@@ -1,6 +1,6 @@
 # karlmdavis/obsidian-operator
 
-_Last updated: 2026-11-29 15:01 UTC_
+_Last updated: 2026-11-30 18:20 UTC_
 
 ```mermaid
 xychart-beta
@@ -20,7 +20,7 @@ xychart-beta
 xychart-beta
   title "Unique Clones per Month"
   x-axis ["2026-03", "2026-04", "2026-05", "2026-06", "2026-07", "2026-08", "2026-09", "2026-10", "2026-11"]
-  line [5, 18, 37, 27, 19, 20, 27, 44, 33]
+  line [5, 18, 37, 27, 19, 20, 27, 44, 35]
 ```
 
 ## Traffic
