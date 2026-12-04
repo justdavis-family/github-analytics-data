@@ -1,6 +1,6 @@
 # karlmdavis/test-repo-for-move
 
-_Last updated: 2026-12-03 06:12 UTC_
+_Last updated: 2026-12-04 14:19 UTC_
 
 ```mermaid
 xychart-beta
@@ -36,7 +36,7 @@ xychart-beta
 | 2026-09 | 0.0 | 0.0 | 0.1 | 0.1 |
 | 2026-10 | 0.0 | 0.0 | 0.4 | 0.5 |
 | 2026-11 | 0.0 | 0.0 | 0.4 | 0.5 |
-| 2026-12 | 0.0 | 0.0 | 1.0 | 1.0 |
+| 2026-12 | 0.0 | 0.0 | 0.3 | 0.3 |
 
 ## Current Totals
 

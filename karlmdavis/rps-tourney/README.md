@@ -1,6 +1,6 @@
 # karlmdavis/rps-tourney
 
-_Last updated: 2026-12-03 06:12 UTC_
+_Last updated: 2026-12-04 14:19 UTC_
 
 ```mermaid
 xychart-beta
@@ -36,7 +36,7 @@ xychart-beta
 | 2026-09 | 0.4 | 0.4 | 0.9 | 0.9 |
 | 2026-10 | 0.7 | 0.7 | 0.7 | 0.8 |
 | 2026-11 | 0.7 | 0.7 | 0.7 | 0.8 |
-| 2026-12 | 1.0 | 1.0 | 1.5 | 1.5 |
+| 2026-12 | 0.7 | 0.7 | 1.0 | 1.0 |
 
 ## Current Totals
 
