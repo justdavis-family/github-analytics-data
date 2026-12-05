@@ -1,6 +1,6 @@
 # karlmdavis
 
-_Last updated: 2026-12-04 14:19 UTC_
+_Last updated: 2026-12-05 15:11 UTC_
 
 ## Unique Visitors per Day
 
@@ -118,12 +118,12 @@ _Last updated: 2026-12-04 14:19 UTC_
 | karlmdavis/bbonfhir-dev-infra-docker | 0.3 | 0.3 | 0.2 | 0.4 |
 | karlmdavis/can-i-kayak-baltimore | 0.3 | 0.3 | 0.1 | 0.5 |
 | karlmdavis/datanucleus-test-jdo-1-to-n | 0.1 | 0.1 | 0.0 | 0.0 |
-| karlmdavis/dotfiles | 0.4 | 5.6 | 4.3 | 6.4 |
-| karlmdavis/fhir-benchmarks | 0.9 | 1.3 | 1.6 | 2.5 |
+| karlmdavis/dotfiles | 0.4 | 5.6 | 4.3 | 6.3 |
+| karlmdavis/fhir-benchmarks | 0.9 | 1.3 | 1.6 | 2.6 |
 | karlmdavis/hapi-fhir-jpaserver-starter | 0.1 | 0.2 | 0.1 | 0.1 |
 | karlmdavis/hello-rust-actix | 0.2 | 0.3 | 0.2 | 0.4 |
 | karlmdavis/jessentials | 0.3 | 0.5 | 0.5 | 0.7 |
-| karlmdavis/justdavis-ansible | 0.3 | 1.4 | 6.4 | 6.7 |
+| karlmdavis/justdavis-ansible | 0.3 | 1.4 | 6.4 | 6.6 |
 | karlmdavis/justdavis-finances | 19.0 | 10.2 | 0.0 | 0.0 |
 | karlmdavis/justdavis-karl | 0.6 | 0.5 | 0.4 | 0.8 |
 | karlmdavis/justdavis-puppet | 0.4 | 0.3 | 0.2 | 0.5 |
@@ -164,12 +164,12 @@ _Last updated: 2026-12-04 14:19 UTC_
 | karlmdavis/bbonfhir-dev-infra-docker | 0.3 | 0.3 | 0.2 | 0.5 |
 | karlmdavis/can-i-kayak-baltimore | 0.3 | 0.3 | 0.1 | 0.5 |
 | karlmdavis/datanucleus-test-jdo-1-to-n | 0.1 | 0.1 | 0.0 | 0.0 |
-| karlmdavis/dotfiles | 0.7 | 13.5 | 9.3 | 11.9 |
+| karlmdavis/dotfiles | 0.7 | 13.5 | 9.3 | 11.8 |
 | karlmdavis/fhir-benchmarks | 1.0 | 1.7 | 1.9 | 4.1 |
 | karlmdavis/hapi-fhir-jpaserver-starter | 0.1 | 0.2 | 0.1 | 0.1 |
-| karlmdavis/hello-rust-actix | 0.2 | 0.3 | 0.2 | 0.5 |
-| karlmdavis/jessentials | 0.6 | 0.7 | 0.6 | 0.8 |
-| karlmdavis/justdavis-ansible | 0.3 | 3.3 | 45.2 | 15.6 |
+| karlmdavis/hello-rust-actix | 0.2 | 0.3 | 0.2 | 0.6 |
+| karlmdavis/jessentials | 0.6 | 0.7 | 0.6 | 0.7 |
+| karlmdavis/justdavis-ansible | 0.3 | 3.3 | 45.2 | 15.4 |
 | karlmdavis/justdavis-finances | 49.4 | 26.4 | 0.0 | 0.0 |
 | karlmdavis/justdavis-karl | 0.9 | 1.5 | 0.4 | 0.9 |
 | karlmdavis/justdavis-puppet | 0.4 | 0.3 | 0.2 | 0.6 |
@@ -188,7 +188,7 @@ _Last updated: 2026-12-04 14:19 UTC_
 | karlmdavis/rps-tourney | 0.2 | 0.5 | 0.6 | 0.8 |
 | karlmdavis/sample-maven-and-rcp | 0.1 | 0.3 | 0.1 | 0.5 |
 | karlmdavis/stockfighter-trades-solutions | 0.3 | 0.3 | 0.1 | 0.4 |
-| karlmdavis/test-repo-for-move | 0.3 | 0.2 | 0.1 | 0.5 |
+| karlmdavis/test-repo-for-move | 0.3 | 0.2 | 0.1 | 0.4 |
 | karlmdavis/todoist-ai | 0.0 | 0.1 | 0.1 | 0.1 |
 | karlmdavis/usgs-water-api-java | 3.4 | 3.3 | 2.7 | 0.9 |
 | karlmdavis/workstation-base-ansible-role | 0.4 | 0.3 | 0.2 | 0.5 |
