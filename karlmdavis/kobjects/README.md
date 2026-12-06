@@ -1,6 +1,6 @@
 # karlmdavis/kobjects
 
-_Last updated: 2026-12-05 15:11 UTC_
+_Last updated: 2026-12-06 15:14 UTC_
 
 ```mermaid
 xychart-beta
@@ -36,7 +36,7 @@ xychart-beta
 | 2026-09 | 0.0 | 0.0 | 0.3 | 0.4 |
 | 2026-10 | 0.1 | 0.1 | 0.8 | 1.0 |
 | 2026-11 | 0.1 | 0.1 | 0.6 | 0.8 |
-| 2026-12 | 0.5 | 0.5 | 0.8 | 1.0 |
+| 2026-12 | 0.4 | 0.4 | 0.6 | 0.8 |
 
 ## Current Totals
 
