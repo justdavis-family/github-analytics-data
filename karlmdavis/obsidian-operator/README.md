@@ -1,6 +1,6 @@
 # karlmdavis/obsidian-operator
 
-_Last updated: 2026-12-07 18:25 UTC_
+_Last updated: 2026-12-08 17:39 UTC_
 
 ```mermaid
 xychart-beta
@@ -36,7 +36,7 @@ xychart-beta
 | 2026-09 | 0.0 | 0.0 | 0.9 | 2.0 |
 | 2026-10 | 0.1 | 0.1 | 1.4 | 2.3 |
 | 2026-11 | 0.1 | 0.1 | 1.2 | 2.2 |
-| 2026-12 | 0.0 | 0.0 | 1.8 | 3.0 |
+| 2026-12 | 0.0 | 0.0 | 1.6 | 2.6 |
 
 ## Current Totals
 
