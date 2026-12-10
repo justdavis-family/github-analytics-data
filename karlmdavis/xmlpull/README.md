@@ -1,6 +1,6 @@
 # karlmdavis/xmlpull
 
-_Last updated: 2026-12-09 19:56 UTC_
+_Last updated: 2026-12-10 21:56 UTC_
 
 ```mermaid
 xychart-beta
