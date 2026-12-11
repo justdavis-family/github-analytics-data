@@ -1,6 +1,6 @@
 # karlmdavis
 
-_Last updated: 2026-12-10 21:56 UTC_
+_Last updated: 2026-12-11 22:51 UTC_
 
 ## Unique Visitors per Day
 
@@ -100,7 +100,7 @@ _Last updated: 2026-12-10 21:56 UTC_
 | karlmdavis/todoist-ai | 0.1 | 0.0 | 0.0 | 0.3 |
 | karlmdavis/usgs-water-api-java | 0.0 | 0.0 | 0.0 | 0.0 |
 | karlmdavis/workstation-base-ansible-role | 0.0 | 0.0 | 0.0 | 0.0 |
-| karlmdavis/xmlpull | 1.7 | 0.4 | 2.5 | 0.9 |
+| karlmdavis/xmlpull | 1.7 | 0.4 | 2.5 | 0.8 |
 
 ## Unique Clones (avg/day)
 
@@ -123,7 +123,7 @@ _Last updated: 2026-12-10 21:56 UTC_
 | karlmdavis/hapi-fhir-jpaserver-starter | 0.1 | 0.2 | 0.1 | 0.1 |
 | karlmdavis/hello-rust-actix | 0.2 | 0.3 | 0.2 | 0.5 |
 | karlmdavis/jessentials | 0.3 | 0.5 | 0.5 | 0.7 |
-| karlmdavis/justdavis-ansible | 0.3 | 1.4 | 6.4 | 6.6 |
+| karlmdavis/justdavis-ansible | 0.3 | 1.4 | 6.4 | 6.7 |
 | karlmdavis/justdavis-finances | 19.0 | 10.2 | 0.0 | 0.0 |
 | karlmdavis/justdavis-karl | 0.6 | 0.5 | 0.4 | 0.8 |
 | karlmdavis/justdavis-puppet | 0.4 | 0.3 | 0.2 | 0.5 |
@@ -132,10 +132,10 @@ _Last updated: 2026-12-10 21:56 UTC_
 | karlmdavis/kxml2 | 1.0 | 0.7 | 0.8 | 1.0 |
 | karlmdavis/ldap-plugin | 0.0 | 0.1 | 0.0 | 0.1 |
 | karlmdavis/lego-ev3dev-rs | 1.0 | 0.7 | 0.5 | 0.8 |
-| karlmdavis/liquibase | 0.1 | 0.1 | 0.0 | 0.1 |
+| karlmdavis/liquibase | 0.1 | 0.1 | 0.0 | 0.2 |
 | karlmdavis/m2e-core | 0.2 | 0.3 | 0.2 | 0.5 |
 | karlmdavis/m2e-core-tests | 0.2 | 0.2 | 0.0 | 0.2 |
-| karlmdavis/obsidian-operator | 0.6 | 0.9 | 0.7 | 1.3 |
+| karlmdavis/obsidian-operator | 0.6 | 0.9 | 0.7 | 1.4 |
 | karlmdavis/perfect-note | 0.3 | 0.3 | 0.1 | 0.5 |
 | karlmdavis/puppet-archive | 0.1 | 0.1 | 0.0 | 0.1 |
 | karlmdavis/puppet-sonar | 0.3 | 0.3 | 0.1 | 0.6 |
@@ -168,8 +168,8 @@ _Last updated: 2026-12-10 21:56 UTC_
 | karlmdavis/fhir-benchmarks | 1.0 | 1.7 | 1.9 | 5.0 |
 | karlmdavis/hapi-fhir-jpaserver-starter | 0.1 | 0.2 | 0.1 | 0.1 |
 | karlmdavis/hello-rust-actix | 0.2 | 0.3 | 0.2 | 0.6 |
-| karlmdavis/jessentials | 0.6 | 0.7 | 0.6 | 0.8 |
-| karlmdavis/justdavis-ansible | 0.3 | 3.3 | 45.2 | 15.7 |
+| karlmdavis/jessentials | 0.6 | 0.7 | 0.6 | 0.7 |
+| karlmdavis/justdavis-ansible | 0.3 | 3.3 | 45.2 | 16.1 |
 | karlmdavis/justdavis-finances | 49.4 | 26.4 | 0.0 | 0.0 |
 | karlmdavis/justdavis-karl | 0.9 | 1.5 | 0.4 | 0.9 |
 | karlmdavis/justdavis-puppet | 0.4 | 0.3 | 0.2 | 0.6 |
@@ -178,10 +178,10 @@ _Last updated: 2026-12-10 21:56 UTC_
 | karlmdavis/kxml2 | 1.2 | 0.9 | 1.1 | 1.2 |
 | karlmdavis/ldap-plugin | 0.0 | 0.1 | 0.0 | 0.1 |
 | karlmdavis/lego-ev3dev-rs | 1.2 | 0.7 | 0.5 | 0.9 |
-| karlmdavis/liquibase | 0.1 | 0.1 | 0.0 | 0.1 |
+| karlmdavis/liquibase | 0.1 | 0.1 | 0.0 | 0.4 |
 | karlmdavis/m2e-core | 0.2 | 1.3 | 0.2 | 0.6 |
 | karlmdavis/m2e-core-tests | 0.2 | 0.3 | 0.0 | 0.2 |
-| karlmdavis/obsidian-operator | 0.9 | 1.5 | 1.5 | 2.2 |
+| karlmdavis/obsidian-operator | 0.9 | 1.5 | 1.5 | 2.3 |
 | karlmdavis/perfect-note | 0.6 | 0.3 | 0.1 | 0.5 |
 | karlmdavis/puppet-archive | 0.1 | 0.1 | 0.0 | 0.1 |
 | karlmdavis/puppet-sonar | 0.3 | 0.3 | 0.1 | 0.6 |
@@ -191,7 +191,7 @@ _Last updated: 2026-12-10 21:56 UTC_
 | karlmdavis/test-repo-for-move | 0.3 | 0.2 | 0.1 | 0.5 |
 | karlmdavis/todoist-ai | 0.0 | 0.1 | 0.1 | 0.1 |
 | karlmdavis/usgs-water-api-java | 3.4 | 3.3 | 2.7 | 0.9 |
-| karlmdavis/workstation-base-ansible-role | 0.4 | 0.3 | 0.2 | 0.4 |
+| karlmdavis/workstation-base-ansible-role | 0.4 | 0.3 | 0.2 | 0.5 |
 | karlmdavis/xmlpull | 0.2 | 0.6 | 1.2 | 1.4 |
 
 ## Current Totals

@@ -1,6 +1,6 @@
 # karlmdavis/hapi-fhir-jpaserver-starter
 
-_Last updated: 2026-12-10 21:56 UTC_
+_Last updated: 2026-12-11 22:51 UTC_
 
 ```mermaid
 xychart-beta
