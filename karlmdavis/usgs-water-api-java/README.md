@@ -1,6 +1,6 @@
 # karlmdavis/usgs-water-api-java
 
-_Last updated: 2026-12-11 22:51 UTC_
+_Last updated: 2026-12-12 21:32 UTC_
 
 ```mermaid
 xychart-beta
@@ -36,7 +36,7 @@ xychart-beta
 | 2026-09 | 0.0 | 0.0 | 0.8 | 1.7 |
 | 2026-10 | 0.0 | 0.0 | 0.6 | 1.1 |
 | 2026-11 | 0.0 | 0.0 | 0.6 | 0.7 |
-| 2026-12 | 0.0 | 0.0 | 0.6 | 0.8 |
+| 2026-12 | 0.0 | 0.0 | 0.5 | 0.6 |
 
 ## Current Totals
 
