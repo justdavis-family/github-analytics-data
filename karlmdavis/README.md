@@ -1,6 +1,6 @@
 # karlmdavis
 
-_Last updated: 2026-12-15 06:07 UTC_
+_Last updated: 2026-12-16 06:05 UTC_
 
 ## Unique Visitors per Day
 
@@ -148,7 +148,7 @@ _Last updated: 2026-12-15 06:07 UTC_
 | karlmdavis/rps-tourney | 0.2 | 0.5 | 0.6 | 0.7 |
 | karlmdavis/sample-maven-and-rcp | 0.1 | 0.3 | 0.1 | 0.5 |
 | karlmdavis/stockfighter-trades-solutions | 0.3 | 0.3 | 0.1 | 0.4 |
-| karlmdavis/test-repo-for-move | 0.3 | 0.2 | 0.1 | 0.4 |
+| karlmdavis/test-repo-for-move | 0.3 | 0.2 | 0.1 | 0.5 |
 | karlmdavis/todoist-ai | 0.0 | 0.1 | 0.1 | 0.1 |
 | karlmdavis/usgs-water-api-java | 1.4 | 1.3 | 1.0 | 0.6 |
 | karlmdavis/workstation-base-ansible-role | 0.4 | 0.3 | 0.2 | 0.4 |
