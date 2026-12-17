@@ -1,6 +1,6 @@
 # karlmdavis/ansible-role-bind-dns
 
-_Last updated: 2026-12-16 06:05 UTC_
+_Last updated: 2026-12-17 06:05 UTC_
 
 ```mermaid
 xychart-beta
@@ -36,7 +36,7 @@ xychart-beta
 | 2026-09 | 0.1 | 0.1 | 0.4 | 0.4 |
 | 2026-10 | 0.1 | 0.4 | 0.5 | 0.5 |
 | 2026-11 | 0.1 | 0.2 | 0.6 | 0.6 |
-| 2026-12 | 0.1 | 0.1 | 0.6 | 0.6 |
+| 2026-12 | 0.1 | 0.1 | 0.5 | 0.5 |
 
 ## Current Totals
 
